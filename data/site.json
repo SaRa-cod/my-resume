@@ -1,11 +1,35 @@
 {
-  "contact": {
-    "email": "sara.saadatsalmani8176@iau.ir",
-    "linkedin": "https://www.linkedin.com/in/sara-saadat-b38403368",
-    "github": "https://github.com/SaRa-cod",
-    "googleScholar": "https://share.google/GBPB8LXcnzM7MGx1m",
-    "researchGate": "https://www.researchgate.net/profile/Sara-Saadat-Salmani"
+  "profile": {
+    "name": "Sara Saadat Salmani",
+    "title": "Junior Researcher | Web Developer",
+    "intro": "",
+    "photo": "uploads/1796937230812.jpg"
   },
+  "about": {
+    "description": ""
+  },
+  "education": [
+    {
+      "degree": "Bachelor's Degree in Computer Engineering",
+      "field": "Computer Engineering",
+      "institution": "Islamic Azad University, Karaj Branch",
+      "startDate": "",
+      "endDate": "",
+      "description": ""
+    }
+  ],
+  "research": [
+    {
+      "title": "Fusion of Blockchain and Multi-Agent Reinforcement Learning for Task Offloading in Edge Computing: A Technical Report",
+      "type": "Technical Report",
+      "author": "Sara Saadat Salmani",
+      "date": "February 2026",
+      "doi": "10.13140/RG.2.2.25992.28162",
+      "description": "A technical report exploring the integration of blockchain and multi-agent reinforcement learning for task offloading in edge computing.",
+      "pdf": "",
+      "url": "https://www.researchgate.net/profile/Sara-Saadat-Salmani"
+    }
+  ],
   "skills": [
     {
       "name": "C++",
@@ -64,40 +88,16 @@
     ],
     "projects": []
   },
-  "education": [
-    {
-      "degree": "Bachelor's Degree in Computer Engineering",
-      "field": "Computer Engineering",
-      "institution": "Islamic Azad University, Karaj Branch",
-      "startDate": "",
-      "endDate": "",
-      "description": ""
-    }
-  ],
-  "profile": {
-    "name": "Sara Saadat Salmani",
-    "title": "Junior Researcher | Web Development",
-    "intro": "",
-    "photo": "uploads/1794046122512.jpg"
+  "courses": [],
+  "contact": {
+    "email": "sara.saadatsalmani8176@iau.ir",
+    "linkedin": "https://www.linkedin.com/in/sara-saadat-b38403368",
+    "github": "https://github.com/SaRa-cod",
+    "googleScholar": "https://share.google/GBPB8LXcnzM7MGx1m",
+    "researchGate": "https://www.researchgate.net/profile/Sara-Saadat-Salmani"
   },
   "siteSettings": {
-    "footerText": "© 2026 Sara Saadat Salmani. All rights reserved.",
+    "footerText": "© 2026 Sara Saadat Salmani.",
     "metaDescription": "Sara Saadat Salmani — Computer Engineering graduate interested in AI research and software development."
-  },
-  "about": {
-    "description": ""
-  },
-  "courses": [],
-  "research": [
-    {
-      "title": "Fusion of Blockchain and Multi-Agent Reinforcement Learning for Task Offloading in Edge Computing: A Technical Report",
-      "type": "Technical Report",
-      "author": "Sara Saadat Salmani",
-      "date": "February 2026",
-      "doi": "10.13140/RG.2.2.25992.28162",
-      "description": "A technical report exploring the integration of blockchain and multi-agent reinforcement learning for task offloading in edge computing.",
-      "pdf": "",
-      "url": "https://www.researchgate.net/profile/Sara-Saadat-Salmani"
-    }
-  ]
+  }
 }
