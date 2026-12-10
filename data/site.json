@@ -1,0 +1,103 @@
+{
+  "contact": {
+    "email": "sara.saadatsalmani8176@iau.ir",
+    "linkedin": "https://www.linkedin.com/in/sara-saadat-b38403368",
+    "github": "https://github.com/SaRa-cod",
+    "googleScholar": "https://share.google/GBPB8LXcnzM7MGx1m",
+    "researchGate": "https://www.researchgate.net/profile/Sara-Saadat-Salmani"
+  },
+  "skills": [
+    {
+      "name": "C++",
+      "level": "To be updated",
+      "category": "Programming"
+    },
+    {
+      "name": "HTML",
+      "level": "To be updated",
+      "category": "Web Development"
+    },
+    {
+      "name": "CSS",
+      "level": "To be updated",
+      "category": "Web Development"
+    },
+    {
+      "name": "JavaScript",
+      "level": "To be updated",
+      "category": "Web Development"
+    },
+    {
+      "name": "PHP",
+      "level": "To be updated",
+      "category": "Web Development"
+    },
+    {
+      "name": "Web Development",
+      "level": "To be updated",
+      "category": "Development"
+    },
+    {
+      "name": "Junior Researcher",
+      "level": "Junior",
+      "category": "Research"
+    },
+    {
+      "name": "Machine Learning",
+      "level": "Basic",
+      "category": "AI & ML"
+    },
+    {
+      "name": "English",
+      "level": "B1",
+      "category": "Language"
+    }
+  ],
+  "webDevelopment": {
+    "description": "",
+    "technologies": [
+      "Front-End Development",
+      "Back-End Development",
+      "Website Development",
+      "PHP",
+      "JavaScript"
+    ],
+    "projects": []
+  },
+  "education": [
+    {
+      "degree": "Bachelor's Degree in Computer Engineering",
+      "field": "Computer Engineering",
+      "institution": "Islamic Azad University, Karaj Branch",
+      "startDate": "",
+      "endDate": "",
+      "description": ""
+    }
+  ],
+  "profile": {
+    "name": "Sara Saadat Salmani",
+    "title": "Junior Researcher | Web Development",
+    "intro": "",
+    "photo": "uploads/1794046122512.jpg"
+  },
+  "siteSettings": {
+    "footerText": "© 2026 Sara Saadat Salmani. All rights reserved.",
+    "metaDescription": "Sara Saadat Salmani — Computer Engineering graduate interested in AI research and software development."
+  },
+  "about": {
+    "description": ""
+  },
+  "courses": [],
+  "research": [
+    {
+      "title": "Fusion of Blockchain and Multi-Agent Reinforcement Learning for Task Offloading in Edge Computing: A Technical Report",
+      "type": "Technical Report",
+      "author": "Sara Saadat Salmani",
+      "date": "February 2026",
+      "doi": "10.13140/RG.2.2.25992.28162",
+      "description": "A technical report exploring the integration of blockchain and multi-agent reinforcement learning for task offloading in edge computing.",
+      "pdf": "",
+      "url": "https://www.researchgate.net/profile/Sara-Saadat-Salmani"
+    }
+  ]
+}
