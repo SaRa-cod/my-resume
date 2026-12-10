@@ -1,6 +1,6 @@
 backend:
-  name: git-gateway
-  branch: main
+  name: turbo-github
+  turbo_site_id: 0cb9a53d-bd47-498a-b9ab-1ccce9160b7e
 
 # Local development only
 local_backend: true
